@@ -6,6 +6,7 @@
       {
         "id": "33701f476dcc0296",
         "type": "tabs",
+        "dimension": 99.99999999999999,
         "children": [
           {
             "id": "24f074e349c88030",
@@ -37,22 +38,6 @@
           }
         ],
         "currentTab": 1
-      },
-      {
-        "id": "a48e4fe76270c5c1",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "181876d09e2d47b0",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
@@ -114,7 +99,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "8b2b28865272ab71",
@@ -197,16 +182,27 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "feeabfe8803a4278",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 426.59375
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -216,10 +212,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "181876d09e2d47b0",
+  "active": "b8c40b7b3a28c778",
   "lastOpenFiles": [
     "Storage and Retrieval/Storage and Retrieval.md",
+    "Encoding and Evolution/Encoding and Evolution.md",
     "Index.md",
+    "Encoding and Evolution",
     "Untitled 1.md",
     "Untitled.md",
     "Storage and Retrieval"
